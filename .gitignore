@@ -31,3 +31,9 @@ Carthage
 # `pod install` in .travis.yml
 #
 # Pods/
+
+# Swift Package Manager build and index output
+.build/
+
+# Xcode's settings for the package when opened as Package.swift
+.swiftpm/
